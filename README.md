@@ -9,14 +9,16 @@ Two offline Android apps I design and build in my own time. The source code is p
 
 Neither app is on the Play Store yet, and neither has outside users yet.
 
+The demo videos play in your browser. This page is also available as a website: [abhijeet-chatterjee.github.io/apps](https://abhijeet-chatterjee.github.io/apps/).
+
 ---
 
 ## galla-book
 
 <p align="center">
-  <a href="media/galla-book/demo.mp4"><img src="media/galla-book/demo.gif" width="300" alt="galla-book demo: dashboard, new dispatch, unloading date, part payment, party khata and Hindi"></a>
+  <a href="https://abhijeet-chatterjee.github.io/apps/media/galla-book/demo.mp4"><img src="media/galla-book/demo.gif" width="300" alt="galla-book demo: dashboard, new dispatch, unloading date, part payment, party khata and Hindi"></a>
   <br>
-  <sub>The GIF runs at 2.5× speed. <a href="media/galla-book/demo.mp4"><b>Watch the full demo at normal speed (1:33, MP4)</b></a></sub>
+  <sub>The GIF runs at 2.5× speed. <a href="https://abhijeet-chatterjee.github.io/apps/media/galla-book/demo.mp4"><b>Watch the full demo at normal speed (1:33, MP4)</b></a></sub>
 </p>
 
 ### The problem
@@ -76,9 +78,9 @@ Recorded on an Android 16 emulator using the app's test build, which has the sam
 ## LaneScore
 
 <p align="center">
-  <a href="media/lanescore/demo.mp4"><img src="media/lanescore/demo.gif" width="300" alt="LaneScore demo: match setup, ball-by-ball scoring with Undo, chase, result, scorecard, PDF and player stats"></a>
+  <a href="https://abhijeet-chatterjee.github.io/apps/media/lanescore/demo.mp4"><img src="media/lanescore/demo.gif" width="300" alt="LaneScore demo: match setup, ball-by-ball scoring with Undo, chase, result, scorecard, PDF and player stats"></a>
   <br>
-  <sub>The GIF runs at 2.5× speed. <a href="media/lanescore/demo.mp4"><b>Watch the full demo at normal speed (2:22, MP4)</b></a></sub>
+  <sub>The GIF runs at 2.5× speed. <a href="https://abhijeet-chatterjee.github.io/apps/media/lanescore/demo.mp4"><b>Watch the full demo at normal speed (2:22, MP4)</b></a></sub>
 </p>
 
 ### The problem
@@ -142,7 +144,7 @@ Recorded on an Android 16 emulator from a debug build. The teams and players are
 
 ## Downloads
 
-Signed APKs will be published on the [Releases](../../releases) page. Each will list its SHA-256 checksum so you can confirm the file hasn't been altered.
+Signed APKs will be published on the [Releases](https://github.com/abhijeet-chatterjee/apps/releases) page. Each will list its SHA-256 checksum so you can confirm the file hasn't been altered.
 
 ## Source code
 
