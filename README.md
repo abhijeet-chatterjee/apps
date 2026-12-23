@@ -1,11 +1,11 @@
 # Apps
 
-Two offline Android apps I design and build in my own time. The source code is private. This repository holds demo videos and screenshots, and will hold signed APKs once they're ready.
+Two offline Android apps I design and build in my own time. The source code is private. This repository holds demo videos, screenshots and demo APKs you can install.
 
-| App | What it does | Status |
-| --- | --- | --- |
-| [galla-book](#galla-book) | A credit and payment book for grain traders. It follows every truck from dispatch to payment, in English and हिन्दी. | v0.6.0, in testing |
-| [LaneScore](#lanescore) | A ball-by-ball cricket scorer for street and gully matches, with house rules, Undo and PDF scorecards. | v0.1.0, pre-release |
+| App | What it does | Status | Try it |
+| --- | --- | --- | --- |
+| [galla-book](#galla-book) | A credit and payment book for grain traders. It follows every truck from dispatch to payment, in English and हिन्दी. | v0.6.0, in testing | [Download APK](https://github.com/abhijeet-chatterjee/apps/releases/download/demo-2026-12-23/galla-book-0.6.0-demo.apk) |
+| [LaneScore](#lanescore) | A ball-by-ball cricket scorer for street and gully matches, with house rules, Undo and PDF scorecards. | v0.1.0, pre-release | [Download APK](https://github.com/abhijeet-chatterjee/apps/releases/download/demo-2026-12-23/lanescore-0.1.0-demo.apk) |
 
 Neither app is on the Play Store yet, and neither has outside users yet.
 
@@ -144,7 +144,14 @@ Recorded on an Android 16 emulator from a debug build. The teams and players are
 
 ## Downloads
 
-Signed APKs will be published on the [Releases](https://github.com/abhijeet-chatterjee/apps/releases) page. Each will list its SHA-256 checksum so you can confirm the file hasn't been altered.
+Demo APKs for Android 8 and later, from the [Releases](https://github.com/abhijeet-chatterjee/apps/releases/tag/demo-2026-12-23) page:
+
+| App | Download | SHA-256 |
+| --- | --- | --- |
+| galla-book 0.6.0 | [galla-book-0.6.0-demo.apk](https://github.com/abhijeet-chatterjee/apps/releases/download/demo-2026-12-23/galla-book-0.6.0-demo.apk) (1.6 MB) | `ef3d6fc58fb343931161d23e447663d3edfa988c53c32334c3c2baa7f09db600` |
+| LaneScore 0.1.0 | [lanescore-0.1.0-demo.apk](https://github.com/abhijeet-chatterjee/apps/releases/download/demo-2026-12-23/lanescore-0.1.0-demo.apk) (11.7 MB) | `a76a00fda15551a3b04a55389099f5ad1f8eb38fc2e958e8b7f2b33946872706` |
+
+The galla-book demo build needs internet: it backs up what you enter to the developer's Google Sheet each night. LaneScore works fully offline.
 
 ## Source code
 
